@@ -15,10 +15,10 @@
 
 \setmainfont{DejaVu Serif}
 \setmonofont[
- BoldFont={Anonymous Pro}, 
- ItalicFont={Anonymous Pro},
- BoldItalicFont={Anonymous Pro}
- ]{Anonymous Pro}
+ BoldFont={JetBrains Mono Regular}, 
+ ItalicFont={JetBrains Mono Regular},
+ BoldItalicFont={JetBrains Mono Regular}
+ ]{JetBrains Mono Regular}
 
 \lstset{columns=fullflexible}
 \lstset{basicstyle=\scriptsize\ttfamily}
@@ -35,7 +35,7 @@
 \textheight 250mm
 
 \pagestyle{fancy}
-\lhead{Tula State University (Surname 1, Surname 2, Surname 3)}
+\lhead{села-сдала (Минкин, Панов, Хорошавцев)}
 \chead{}
 \rhead{\thepage\ of \pageref{LastPage}}
 \lfoot{}
@@ -45,14 +45,6 @@
 \newcommand{\includecpp}[2]{
     \subsection{#1}\
     \lstinputlisting[language=c++, breaklines=true]{#2}
-}
-\newcommand{\includepy}[2]{
-    \subsection{#1}\
-    \lstinputlisting[language=python, breaklines=true]{#2}
-}
-\newcommand{\includescript}[2]{
-    \subsection{#1}\
-    \lstinputlisting[breaklines=true]{#2}
 }
 \newcommand{\includetex}[2]{
     \subsection{#1}\
@@ -66,7 +58,7 @@
 \pagenumbering{Roman}
 
 \begin{center}
-	\Huge\textsc{трдшечка команды "села-сдала" к так называемому финалу вкошп}
+	\Huge\textsc{Трдшечка команды "села-сдала" к финалу вкошп}
 
 	\huge села-сдала (Минкин, Панов, Хорошавцев)
 
@@ -74,8 +66,6 @@
 \end{center}
 
 \begin{multicols*}{2}
-    \tableofcontents
-
     \pagenumbering{arabic}
     \setcounter{page}{1}
     \input{contents.tex}

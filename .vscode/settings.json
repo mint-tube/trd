@@ -1,0 +1,6 @@
+{
+  "files.exclude": {
+    "icpc-trd.pdf": true,
+    ".gitignore": true
+  }
+}

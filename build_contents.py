@@ -16,9 +16,7 @@ def main():
         ".cpp": "\\includecpp",
         ".sh": "\\includescript",
         ".tex": "\\input",
-        ".texs": "\\includetex",
-        ".py": "\\includepy"
-        # Can be expanded to more langs if needed
+        ".texs": "\\includetex"
     }
     workdir_path = Path('.').absolute()
     source_path = workdir_path / 'src'
