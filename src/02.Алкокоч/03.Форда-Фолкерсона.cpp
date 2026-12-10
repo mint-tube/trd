@@ -1,5 +1,3 @@
-#include "template.hpp"
-
 struct rib {
   int u, v, cap, cur;
 };

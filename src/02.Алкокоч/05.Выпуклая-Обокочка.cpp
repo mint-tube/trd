@@ -1,14 +1,9 @@
-#include "template.hpp"
-
 struct dot {
   int x, y;
-
   constexpr dot() {};
   constexpr dot(int x, int y) : x(x), y(y) {}
-
   constexpr dot operator+(const dot &other) const { return dot(x + other.x, y + other.y); }
   constexpr dot operator-(const dot &other) const { return dot(x - other.x, y - other.y); }
-
   constexpr int operator^(const dot &other) const { return x * other.y - y * other.x; }
   constexpr int len() const { return x * x + y * y; }
 };

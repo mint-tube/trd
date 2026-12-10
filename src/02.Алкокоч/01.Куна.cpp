@@ -1,5 +1,3 @@
-#include "template.hpp"
-
 vector<vi> kids;
 vector<int> seen;
 vi match;

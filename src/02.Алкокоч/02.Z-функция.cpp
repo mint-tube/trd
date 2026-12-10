@@ -1,5 +1,3 @@
-#include "template.hpp"
-
 vector<int> z_function(const string &s) {
   int n = s.size();
   vector<int> z(n, 0);
